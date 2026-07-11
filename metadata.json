@@ -1,0 +1,6 @@
+{
+  "name": "Trading Journal Pro",
+  "description": "A comprehensive modern trading journal with dashboard metrics, interactive charts, psychological tracking, calculators, and an AI Trading Coach.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
